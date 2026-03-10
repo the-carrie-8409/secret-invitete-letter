@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP 시크릿 초대장 - 더 케리(THE CARRIE) 창업반</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+        :root {
+            --color-navy: #0B132B;       /* 아주 깊고 다크한 네이비 */
+            --color-navy-light: #1C2541; /* 세련된 톤업 네이비 */
+            --color-yellow: #FFC300;     /* 찐노랑 (임팩트 포인트) */
+        }
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .bg-hero {
+            background-image: linear-gradient(rgba(11, 19, 43, 0.85), rgba(11, 19, 43, 0.95)), url('https://images.unsplash.com/photo-1588514120864-abe2751d3864?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .text-yellow-point { color: var(--color-yellow); }
+        .bg-yellow-point { background-color: var(--color-yellow); color: var(--color-navy); }
+        .border-yellow-point { border-color: var(--color-yellow); }
+        .bg-navy { background-color: var(--color-navy); }
+        .bg-navy-light { background-color: var(--color-navy-light); }
+        .text-navy { color: var(--color-navy); }
+        
+        /* 둥둥 떠다니는 애니메이션 (신규 추가) */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* 페이드인 애니메이션 */
+        .fade-in {
+            animation: fadeIn 1.5s ease-in forwards;
+            opacity: 0;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* 하단 고정 버튼 여백 */
+        .pb-safe { padding-bottom: 90px; }
+    </style>
+</head>
+<body class="antialiased pb-safe">
+
+    <!-- Hero Section -->
+    <header class="bg-hero h-screen min-h-[600px] flex flex-col justify-center items-center text-center px-4 relative">
+        <div class="absolute top-6 left-0 right-0 text-center">
+            <span class="text-white text-xl tracking-widest font-light">THE CARRIE</span>
+        </div>
+        
+        <div class="fade-in max-w-2xl mt-12">
+            <span class="inline-block py-1 px-3 border border-yellow-point text-yellow-point font-bold text-sm mb-6 rounded-full">
+                이전에 문의주신 원장님을 위한 프라이빗 초대장
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+                처음부터 실전까지,<br>더 케리가 함께합니다.
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-10 font-light break-keep">
+                2026년 더 케리 정규 속성 창업반<br>
+                어떤 부분이 가장 고민되셨나요?
+            </p>
+            <button onclick="scrollToSection('empathy-section')" class="animate-bounce text-yellow-point text-3xl">
+                <i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Empathy Section -->
+    <section id="empathy-section" class="py-20 px-4 bg-white">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-10 text-navy">혹시 이런 걱정 때문에 미루고 계신가요?</h2>
+            
+            <div class="space-y-4 text-left max-w-md mx-auto">
+                <div class="bg-white p-5 rounded-lg border-l-4 border-navy shadow-md flex items-start">
+                    <i class="fas fa-check-circle text-gray-300 mt-1 mr-3 text-lg"></i>
+                    <p class="text-gray-800 font-medium">"손재주가 없는데 내가 정말 잘할 수 있을까?"</p>
+                </div>
+                <div class="bg-white p-5 rounded-lg border-l-4 border-navy shadow-md flex items-start">
+                    <i class="fas fa-check-circle text-gray-300 mt-1 mr-3 text-lg"></i>
+                    <p class="text-gray-800 font-medium">"수강료를 투자한 만큼 수익을 낼 수 있을까?"</p>
+                </div>
+                <div class="bg-white p-5 rounded-lg border-l-4 border-navy shadow-md flex items-start">
+                <i class="fas fa-check-circle text-gray-300 mt-1 mr-3 text-lg"></i>
+                <p class="text-gray-800 font-medium">"수료하고 나서 창업은 어떻게 시작해야 하지?"</p>
+            </div>
+        </div>
+
+        <div class="mt-12">
+            <h3 class="text-2xl font-bold text-navy mb-4">그 걱정, <span class="text-yellow-point bg-navy px-2 py-1 rounded">더 케리</span>가 모두 지워드리겠습니다.</h3>
+            <p class="text-gray-600 leading-relaxed font-medium">
+                개인 맞춤 1:1 수업으로, 원장님 본인이 지향하는 디자인을 완벽하게 구현하는 것에 집중합니다.<br>
+                모든 메뉴 시술이 가능한 레벨까지 끌어올리며, 수료증 발급은 기본, 국내외 공급업체 정보부터 요즘 필수인 AI 마케팅 노하우까지 밀착 지원합니다.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Curriculum Section (New) -->
+<section class="py-20 px-4 bg-navy-light text-white">
+    <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+            <span class="text-yellow-point font-bold tracking-wider text-sm">CURRICULUM</span>
+            <h2 class="text-3xl font-bold mt-2">2026 정규 속성 창업반 커리큘럼</h2>
+            <p class="text-gray-400 mt-2">총 10회 수업 / 회당 2.5~3시간 (주 1~2회 스케줄 조율 가능)</p>
+        </div>
+        
+        <div class="bg-navy rounded-2xl p-8 shadow-xl border border-gray-700">
+            <ul class="space-y-6">
+                <li class="flex items-start bg-navy-light p-5 rounded-xl border border-gray-700">
+                    <div class="flex-shrink-0 w-12 h-12 bg-yellow-point text-navy rounded-full flex items-center justify-center font-bold text-lg mr-4 shadow-md">1회</div>
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-1">탄탄한 이론 + AI 마케팅 교육</h4>
+                        <p class="text-gray-400">속눈썹 연장의 기초부터 요즘 필수인 AI를 활용한 실전 마케팅 노하우까지 한 번에</p>
+                    </div>
+                </li>
+                <li class="flex items-start bg-navy-light p-5 rounded-xl border border-gray-700">
+                    <div class="flex-shrink-0 w-12 h-12 bg-yellow-point text-navy rounded-full flex items-center justify-center font-bold text-lg mr-4 shadow-md">2회</div>
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-1">마네킹 수업 + 손감각 수업</h4>
+                        <p class="text-gray-400">실전 전 손끝의 감각을 깨우는 집중 트레이닝</p>
+                    </div>
+                </li>
+                <li class="flex items-start bg-navy-light p-5 rounded-xl border border-gray-700">
+                    <div class="flex-shrink-0 w-12 h-12 bg-yellow-point text-navy rounded-full flex items-center justify-center font-bold text-lg mr-4 shadow-md">6회</div>
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-1">모델 실습 집중 과정</h4>
+                        <p class="text-gray-400">속눈썹 연장의 모든 기술 전수 및 실전 감각 마스터</p>
+                    </div>
+                </li>
+                <li class="flex items-start bg-navy-light p-5 rounded-xl border border-gray-700">
+                    <div class="flex-shrink-0 w-12 h-12 bg-yellow-point text-navy rounded-full flex items-center justify-center font-bold text-lg mr-4 shadow-md">1회</div>
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-1">최종 중간점검 및 피드백</h4>
+                        <p class="text-gray-400">부족한 부분을 채우고 완벽한 시술 점검</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Secret Offer Section -->
+<section class="py-20 px-4 bg-navy text-white relative overflow-hidden">
+    <!-- 배경 장식 -->
+    <div class="absolute top-0 right-0 -mt-10 -mr-10 text-yellow-point opacity-10">
+        <i class="fas fa-gift text-9xl"></i>
+    </div>
+
+    <div class="max-w-4xl mx-auto relative z-10">
+        
+        <!-- ⭐ 신규 추가: 통통 튀는 L컬 특별 혜택 배너 -->
+        <div class="max-w-2xl mx-auto mb-16 px-2">
+            <div class="bg-yellow-point rounded-2xl p-6 shadow-[0_10px_25px_-5px_rgba(255,195,0,0.4)] animate-float text-center border-2 border-yellow-300">
+                <p class="text-navy font-extrabold text-lg md:text-2xl mb-3">
+                    💌 지금 이 메시지를 받으신 예비 원장님께만!
+                </p>
+                <p class="text-navy text-base md:text-lg font-bold leading-relaxed break-keep">
+                    요즘 샵에서 없어서 못 쓴다는 <span class="bg-white text-navy px-2 py-1 rounded-md mx-1 shadow-sm font-extrabold">🔥대유행 L컬 속눈썹🔥</span>도<br class="hidden md:block">
+                    특별 혜택으로 아낌없이 팍팍! 제공해 드립니다 🎁✨
+                </p>
+            </div>
+        </div>
+
+        <div class="text-center mb-12">
+            <span class="text-yellow-point font-bold tracking-wider text-sm">SECRET BENEFIT</span>
+            <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4">재문의 원장님 한정 특별 혜택</h2>
+            <p class="text-gray-400">오직 이 링크를 받으신 분들께만 드리는 더 케리의 약속입니다.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- 혜택 1 -->
+            <div class="bg-navy-light p-8 rounded-2xl border border-gray-700 transform transition hover:-translate-y-2">
+                <div class="bg-yellow-point w-12 h-12 rounded-full flex items-center justify-center text-navy text-2xl mb-6 shadow-lg shadow-yellow-500/20">
+                    <i class="fas fa-box-open"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">80만원 상당 스타트 키트 제공</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    더 케리 애정템 C컬 종류별 속눈썹, 자체제작 베스트 속눈썹 등 창업과 연습에 필요한 모든 재료를 아낌없이 지원합니다.
+                </p>
+            </div>
+            <!-- 혜택 2 -->
+            <div class="bg-navy-light p-8 rounded-2xl border border-gray-700 transform transition hover:-translate-y-2">
+                <div class="bg-yellow-point w-12 h-12 rounded-full flex items-center justify-center text-navy text-2xl mb-6 shadow-lg shadow-yellow-500/20">
+                    <i class="fas fa-user-friends"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">수강료 10만원 즉시 할인</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    실습 시 모델을 직접 동반하실 경우, 수강료에서 10만원을 즉시 할인해 드립니다. (카드 3개월 무이자 할부 가능)
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Social Proof / Review -->
+<section class="py-20 px-4 bg-gray-50">
+    <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-10 text-navy">망설이다 시작하신 분들의 이야기</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-navy text-left relative">
+                <i class="fas fa-quote-left text-gray-100 text-4xl absolute top-4 left-4"></i>
+                <p class="text-gray-700 text-sm leading-relaxed relative z-10 pt-6 font-medium">
+                    "손재주가 없어서 한참 고민하다가 3달을 허비했어요. 더 케리 1:1 코칭 덕분에 지금은 월 500 찍고 있습니다. 고민한 시간이 너무 아까워요!"
+                </p>
+                <div class="mt-4 text-xs font-bold text-navy">- 24기 졸업생 김O지 원장님</div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-navy text-left relative">
+                <i class="fas fa-quote-left text-gray-100 text-4xl absolute top-4 left-4"></i>
+                <p class="text-gray-700 text-sm leading-relaxed relative z-10 pt-6 font-medium">
+                    "재료비 부담 때문에 망설였는데, 80만원 상당 키트를 받고 바로 질렀습니다. 챙겨주신 베스트 제품들로 첫 달에 수강료 다 뽑았습니다."
+                </p>
+                <div class="mt-4 text-xs font-bold text-navy">- 25기 졸업생 박O연 원장님</div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-navy text-left relative">
+                <i class="fas fa-quote-left text-gray-100 text-4xl absolute top-4 left-4"></i>
+                <p class="text-gray-700 text-sm leading-relaxed relative z-10 pt-6 font-medium">
+                    "한국에서 더 케리 원장님께 기초부터 AI 마케팅까지 탄탄하게 배우고, 현재 독일에서 성공적으로 샵을 창업했습니다! 해외에서도 통하는 독보적인 기술과 디자인, 정말 감사합니다."
+                </p>
+                <div class="mt-4 text-xs font-bold text-navy">- 26기 졸업생 이O아 원장님 (독일 샵 오픈)</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-navy py-10 text-center text-gray-400 text-sm">
+    <p class="text-yellow-point font-bold tracking-widest text-lg">THE CARRIE</p>
+    <p class="mt-3 text-white font-medium">수강료: 350만원 (VAT 별도) / 수업 예약금: 30만원</p>
+    <p class="mt-2 text-gray-500">본 혜택은 이전에 문의를 남겨주신 고객님들께만 발송된 링크로만 적용됩니다.</p>
+    <p class="mt-1">상담문의: <span class="text-white">010-2794-8409</span></p>
+</footer>
+
+<!-- Bottom Fixed CTA Buttons -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white shadow-[0_-10px_15px_-3px_rgba(0,0,0,0.1)] p-3 z-50 flex gap-2 max-w-lg mx-auto md:max-w-full md:justify-center md:px-10">
+        <button onclick="window.location.href='tel:010-2794-8409'" class="flex-1 py-4 px-4 bg-navy text-white font-bold rounded-xl text-center text-sm md:text-base md:flex-none md:w-64 transition hover:bg-navy-light">
+            <i class="fas fa-phone-alt text-yellow-point mr-2 text-lg"></i> 전화 문의하기
+        </button>
+        <button onclick="openModal('apply')" class="flex-1 py-4 px-4 bg-yellow-point text-navy font-extrabold rounded-xl shadow-lg text-center text-sm md:text-base md:flex-none md:w-64 animate-pulse">
+            혜택 받고 수강 신청
+        </button>
+    </div>
+
+    <!-- Modal (Form) -->
+    <div id="contactModal" class="fixed inset-0 bg-black bg-opacity-70 z-[60] hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl w-full max-w-md overflow-hidden shadow-2xl transform transition-all border-t-8 border-navy">
+            <div class="p-6 relative">
+                <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-navy">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+                
+                <div id="modalContent">
+                    <h3 class="text-2xl font-bold mb-2 text-navy" id="modalTitle">시크릿 혜택 신청하기</h3>
+                    <p class="text-sm text-gray-500 mb-6">아래 정보를 남겨주시면, 특별 혜택을 적용하여 원장님이 직접 연락드립니다.</p>
+                    
+                    <form id="applyForm" onsubmit="submitForm(event)">
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-bold text-navy mb-1">성함</label>
+                                <input type="text" id="applicantName" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-navy outline-none bg-gray-50" placeholder="홍길동">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-navy mb-1">연락처</label>
+                                <input type="tel" id="applicantPhone" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-navy outline-none bg-gray-50" placeholder="010-0000-0000">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-navy mb-1">문의 내용 (선택)</label>
+                                <textarea id="applicantMemo" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-navy outline-none h-24 bg-gray-50" placeholder="가장 궁금하신 점이나 고민되는 점을 적어주세요."></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="w-full mt-6 bg-navy text-yellow-point font-bold py-4 rounded-xl text-lg hover:bg-navy-light transition-colors shadow-lg">
+                            신청 완료하기
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Success Message (Hidden initially) -->
+                <div id="successMessage" class="hidden text-center py-8">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-check text-green-500 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">신청이 완료되었습니다!</h3>
+                    <p class="text-gray-600 text-sm">
+                        남겨주신 연락처로 혜택 적용 안내 및<br>자세한 상담을 위해 곧 연락드리겠습니다.
+                    </p>
+                    <button onclick="closeModal()" class="mt-6 px-6 py-2 bg-gray-100 text-gray-800 rounded-lg font-medium">
+                        닫기
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 부드러운 스크롤 이동
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 모달 열기
+        function openModal(type) {
+            const modal = document.getElementById('contactModal');
+            const title = document.getElementById('modalTitle');
+            
+            if (type === 'consult') {
+                title.innerText = '다시 상담 신청하기';
+            } else {
+                title.innerText = '시크릿 혜택 수강 신청';
+            }
+            
+            modal.classList.remove('hidden');
+            // 초기화
+            document.getElementById('modalContent').classList.remove('hidden');
+            document.getElementById('successMessage').classList.add('hidden');
+            document.getElementById('applyForm').reset();
+        }
+
+        // 모달 닫기
+        function closeModal() {
+            document.getElementById('contactModal').classList.add('hidden');
+        }
+
+        // 폼 제출 (실제 문자 발송 기능으로 연결)
+        function submitForm(event) {
+            event.preventDefault(); // 폼 기본 제출 막기
+            
+            const name = document.getElementById('applicantName').value;
+            const phone = document.getElementById('applicantPhone').value;
+            const memo = document.getElementById('applicantMemo').value;
+            
+            const message = `[더 케리 시크릿 혜택 신청]\n성함: ${name}\n연락처: ${phone}\n문의내용: ${memo || '없음'}`;
+            
+            // 스마트폰의 기본 문자(SMS) 앱을 열고 원장님 번호로 내용 자동 입력
+            const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+            const smsLink = isIOS ? `sms:01027948409&body=${encodeURIComponent(message)}` : `sms:01027948409?body=${encodeURIComponent(message)}`;
+            
+            window.location.href = smsLink;
+            
+            // 전송 완료 화면 표시 (UI 업데이트)
+            document.getElementById('modalContent').classList.add('hidden');
+            document.getElementById('successMessage').classList.remove('hidden');
+        }
+
+        // 배경 클릭시 모달 닫기
+        document.getElementById('contactModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
